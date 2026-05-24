@@ -1,0 +1,11 @@
+{
+  "name": "procedural-earth-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local browser app that renders a procedural 3D Earth without external visual assets.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

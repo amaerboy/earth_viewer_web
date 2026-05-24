@@ -1,0 +1,124 @@
+:root {
+  color: #f7fbff;
+  background: #02040b;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 480px;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(18, 55, 96, 0.26), transparent 32rem),
+    #02040b;
+}
+
+#earth-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.toolbar {
+  position: absolute;
+  left: 50%;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: calc(100vw - 24px);
+  min-height: 52px;
+  gap: 8px;
+  padding: 8px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(218, 235, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(4, 13, 25, 0.74);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(16px);
+}
+
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 96px;
+  min-height: 36px;
+  gap: 8px;
+  padding: 0 12px;
+  color: #eef7ff;
+  border: 1px solid rgba(202, 228, 255, 0.24);
+  border-radius: 6px;
+  background: rgba(21, 39, 58, 0.76);
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background 140ms ease,
+    border-color 140ms ease,
+    transform 140ms ease;
+}
+
+.tool-button:hover {
+  border-color: rgba(229, 242, 255, 0.52);
+  background: rgba(36, 63, 88, 0.82);
+}
+
+.tool-button:focus-visible {
+  outline: 2px solid #8fd3ff;
+  outline-offset: 2px;
+}
+
+.tool-button:active {
+  transform: translateY(1px);
+}
+
+.tool-button[aria-pressed="false"] {
+  color: #c9d6e3;
+  background: rgba(11, 20, 32, 0.78);
+}
+
+.button-icon {
+  display: inline-grid;
+  width: 18px;
+  place-items: center;
+  color: #aee1ff;
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (max-width: 620px) {
+  .app-shell {
+    min-height: 420px;
+  }
+
+  .toolbar {
+    width: calc(100vw - 24px);
+  }
+
+  .tool-button {
+    flex: 1 1 98px;
+    min-width: 82px;
+    padding: 0 10px;
+  }
+}

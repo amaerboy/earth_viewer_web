@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Procedural Earth Viewer</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <canvas id="earth-canvas" aria-label="Interactive procedural 3D Earth"></canvas>
+
+      <section class="toolbar" aria-label="Earth controls">
+        <button class="tool-button" id="pause-button" type="button" aria-pressed="false" title="Pause rotation">
+          <span class="button-icon" aria-hidden="true">Ⅱ</span>
+          <span>Pause</span>
+        </button>
+        <button class="tool-button" id="reset-button" type="button" title="Reset view">
+          <span class="button-icon" aria-hidden="true">↺</span>
+          <span>Reset</span>
+        </button>
+        <button class="tool-button" id="clouds-button" type="button" aria-pressed="true" title="Toggle clouds">
+          <span class="button-icon" aria-hidden="true">☁</span>
+          <span>Clouds</span>
+        </button>
+        <button class="tool-button" id="atmosphere-button" type="button" aria-pressed="true" title="Toggle atmosphere">
+          <span class="button-icon" aria-hidden="true">◎</span>
+          <span>Glow</span>
+        </button>
+        <button class="tool-button" id="stars-button" type="button" aria-pressed="true" title="Toggle stars">
+          <span class="button-icon" aria-hidden="true">✦</span>
+          <span>Stars</span>
+        </button>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
